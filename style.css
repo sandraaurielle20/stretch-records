@@ -1,39 +1,193 @@
-/* Import Inter Typeface from Google Fonts */
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
-
+/* Base Styles & Typography */
 body {
-  font-family: "Inter", sans-serif;
-  line-height: 1.5;
-  color: #222;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  background-color: #f4f4f4;
+  color: #111111;
   margin: 0;
-  padding: 0;
+  padding: 40px;
+  line-height: 1.5;
 }
 
-/* Section Stripe Alternation */
-section.artist-section:nth-of-type(even) {
-  background-color: #f9f9f9;
+/* Brand Header */
+.brand-title,
+header h1 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
 }
 
-.artist-section {
-  padding: 40px 20px;
-  border-bottom: 1px solid #eaeaea;
+/* Top Two-Column Header Layout (Table-like grid structure) */
+.top-header-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  border-top: 2px solid #111;
+  border-bottom: 2px solid #111;
+  padding: 2.5rem 0;
+  margin-bottom: 3rem;
 }
 
-.artist-avatar {
-  width: 120px;
-  height: 120px;
-  border-radius: 50%;
-  object-fit: cover;
+/* Left Column: Intro Section */
+.intro-column .kicker {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #666;
+  margin-bottom: 0.5rem;
 }
 
-.song-list {
+.intro-column h1,
+.intro-column h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0 0 1rem 0;
+  letter-spacing: -1px;
+}
+
+.intro-column p {
+  font-size: 1rem;
+  color: #333;
+  max-width: 450px;
+  margin: 0;
+}
+
+/* Right Column: Jump To Navigation (Table-styled rows) */
+.jump-column .jump-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.jump-list {
   list-style: none;
   padding: 0;
+  margin: 0;
 }
 
-.song-list li {
+.jump-item {
   display: flex;
   justify-content: space-between;
-  padding: 8px 0;
-  border-bottom: 1px solid #eee;
+  align-items: center;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #ccc; /* Table row divider line */
+  font-weight: 600;
+}
+
+.jump-item span {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #666;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+/* Artist Section */
+.artist-section {
+  padding-bottom: 3rem;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid #ddd;
+}
+
+.artist-main-row {
+  display: flex;
+  gap: 2rem;
+  align-items: center; /* Centers avatar with text block */
+  margin-bottom: 2rem;
+}
+
+/* Small Circle Avatars */
+.artist-avatar {
+  width: 120px;
+  height: 120pxs;
+  object-fit: cover;
+  border-radius: 50%; /* Forces the image into a perfect circle */
+  border: 2px solid #ddd;
+}
+
+.artist-info .artist-kicker {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #b33928;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.artist-info h2 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem 0;
+}
+
+.artist-info .artist-meta {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.artist-info .artist-bio {
+  font-size: 0.95rem;
+  color: #333;
+  max-width: 600px;
+  margin: 0;
+}
+
+/* 5 Ranked Song Cards Grid (Table-bordered cell look) */
+.songs-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+}
+
+.song-card {
+  background: #ffffff;
+  border: 1px solid #ccc; /* Table cell border */
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.song-card img {
+  width: 100%;
+  max-width: 120px; /* Ensures the image doesn't exceed the card width */
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  margin: 0 auto 0.5rem; /* Centers the image if max width is specified */
+}
+
+.song-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #222;
+  border-top: 1px solid #eee; /* Internal table cell divider */
+  padding-top: 0.5rem;
+  margin-top: auto;
+}
+
+.song-footer .song-title {
+  font-weight: 500;
+}
+
+.song-footer .song-duration {
+  color: #666;
+}
+
+/* Focus Visible Accessibility State */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
 }
