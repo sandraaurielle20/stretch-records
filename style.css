@@ -191,3 +191,94 @@ select:focus-visible {
   outline: 2px solid #000;
   outline-offset: 2px;
 }
+
+/* Main Page Container */
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f4f4f4;
+  color: #111;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Top Two-Column Header Section */
+.header-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Jump Navigation Right Column */
+.jump-nav {
+  background-color: #fff;
+  padding: 1rem;
+  border: 1px solid #ddd;
+}
+
+.jump-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.jump-nav li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Artist Section Layout */
+.artist-section {
+  background-color: #fff;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid #ddd;
+}
+
+.artist-header-row {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.artist-avatar {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* 5 Ranked Song Cards Row */
+.songs-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+}
+
+.song-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.song-card img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+
+/* Responsive fallback for smaller screens */
+@media (max-width: 768px) {
+  .header-container {
+    grid-template-columns: 1fr;
+  }
+  .songs-grid {
+    grid-template-columns: 1fr;
+  }
+}

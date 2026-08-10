@@ -10,6 +10,7 @@
     <header class="site-header">
       <span class="brand-logo"><h2>STRETCH RECORDS</h2></span>
     </header>
+    
     <main>
         <span class="kicker"><h1><b>THE WHOLE ROSTER</b></h1></span>
         <h1>Artists</h1>
@@ -21,8 +22,7 @@
           <li><a href="#asake">Asake</a></li>
           <li><a href="#miyagi-and-andy-panda">Miyagi and Andy Panda</a></li>
           <li><a href="#johnny-cash">Johnny Cash</a></li>
-        </ul>
-      </nav>
+        </ul>      </nav>
       <!-- Pinkfong Artist Section -->
        <section id="pinkfong" class="artist-section">
         <div class="artist-header">
@@ -186,6 +186,33 @@
 
     <!-- Footer -->
     <footer class="site-footer">
+        <section class="newsletter-section">
+    <h3>Stay Updated</h3>
+    <form action="#" method="get" class="newsletter-form">
+        <div class="form-group">
+            <label for="newsletter-name">Name</label>
+            <input type="text" id="newsletter-name" name="name" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="newsletter-email">Email</label>
+            <input type="email" id="newsletter-email" name="email" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="newsletter-genre">Favorite Genre</label>
+            <select id="newsletter-genre" name="genre" required>
+                <option value="" disabled selected>Select your favorite genre</option>
+                <option value="jazz">Jazz</option>
+                <option value="blues">Blues</option>
+                <option value="soul">Soul</option>
+                <option value="funk">Funk</option>
+            </select>
+        </div>
+        
+        <button type="submit" class="btn-submit">Subscribe</button>
+    </form>
+</section>
         <p>&copy; Stretch Records roster. Source dataset verified.</p>
     </footer>
     </main>
